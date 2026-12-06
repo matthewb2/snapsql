@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7fbfa;
+  --foreground: #1f2d2c;
+  --brand: #5b9b96;
+  --brand-dark: #3f7f7a;
+  --brand-deep: #2f6662;
+  --brand-soft: #edf7f6;
+  --brand-soft-2: #e3f1ef;
+  --brand-line: #cfe3e0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), "Noto Sans KR", Arial, Helvetica, sans-serif;
+}
